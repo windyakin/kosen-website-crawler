@@ -1,7 +1,7 @@
 const File = require('async-file');
 const Log4js = require('log4js');
 const Promise = require('bluebird');
-const del = require('del');
+const { deleteAsync } = require('del');
 
 const logger = Log4js.getLogger();
 logger.level = 'debug';
@@ -16,7 +16,7 @@ logger.level = 'debug';
     const fileIndex = (index + 1).toString().padStart(2, '0');
     return `${fileIndex}_${kosen.name}`;
   });
-  await del(sortedDir);
+  await deleteAsync(sortedDir);
   await Promise.each(kosenWithIndex, async (kosen) => {
     await File.mkdirp(`${sortedDir}/${kosen}`);
     await File.mkdirp(`${sortedDir}/${kosen}/pc`);

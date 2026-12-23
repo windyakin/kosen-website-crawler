@@ -22,7 +22,7 @@ make build
 
 ### Running on local machine
 
-required node version >= 8
+required node version >= 22.12
 
 ```shell
 npm install
