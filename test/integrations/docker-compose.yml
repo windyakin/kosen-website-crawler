@@ -5,7 +5,7 @@ volumes:
 
 services:
   crawler:
-    image: windyakin/kosen-website-crawler:latest
+    image: ghcr.io/windyakin/kosen-website-crawler:latest
     build: ../../
     volumes:
       - ./websites.json:/usr/src/app/websites.json:ro

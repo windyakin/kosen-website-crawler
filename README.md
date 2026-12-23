@@ -4,9 +4,9 @@
 
 ## Getting started
 
-### Now available on Docker Hub! 🐳
+### Now available on GitHub Container Registry! 🐳
 
-* [windyakin/kosen-website-crawler](https://hub.docker.com/r/windyakin/kosen-website-crawler/) 
+* [ghcr.io/windyakin/kosen-website-crawler](https://github.com/windyakin/kosen-website-crawler/pkgs/container/kosen-website-crawler)
 
 #### Run
 
@@ -22,7 +22,7 @@ make build
 
 ### Running on local machine
 
-required node version >= 8
+required node version >= 22.12
 
 ```shell
 npm install

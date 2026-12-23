@@ -22,5 +22,5 @@ jobs:
       - uses: docker/build-push-action@v7
         with:
           platforms: ${{ matrix.platform }}
-          tags: windyakin/kosen-website-crawler:latest
+          tags: ghcr.io/windyakin/kosen-website-crawler:latest
           push: false
